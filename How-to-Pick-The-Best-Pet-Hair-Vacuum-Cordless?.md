@@ -6,7 +6,7 @@ The handhelds are perfect for stairs and upholstery. If you use it for vacuuming
 
 **Decker BDH2000FL**
 
-The Decker is popular for the best features to remove pet hair effectively. It has the round shaped tools and a flexible hose so that you can clean almost cranny and nook.
+The Decker is popular for the best features to [remove pet hair](http://www.wikihow.com/Remove-Pet-Hair) effectively. It has the round shaped tools and a flexible hose so that you can clean almost cranny and nook.
 
 Moreover, this advanced version provides the similar features as the old one but it has the bigger bin and more power. The extension wand is a highlight since you can reach the small corners and hard-to-clean areas in the kitchen or under the couch. However, this tool works well only for base floors.
 
